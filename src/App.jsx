@@ -6,7 +6,7 @@ import './index.css'
 function App() {
 
   return (
-    <Router>
+    <Router basename="/birthday-website-for-karan">
       <MusicPlayer />
       <Routes>
           <Route path="/" element={<Home/>}/>

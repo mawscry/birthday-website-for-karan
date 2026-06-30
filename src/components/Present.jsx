@@ -16,17 +16,28 @@ function Present() {
           <div className="gift-bottom"></div>
           <div id="raffle-red" className="entry raffle raffle-1">
             <div className="no-scale">
-              <span className="ticket-text">Free<br/>Coffee Kopjay☕</span>
+              <span className="ticket-text">
+                Free<br/>
+                Cute Mug☕<br/>
+              </span>
             </div>
           </div>
           <div id="raffle-red" className="entry raffle raffle-2">
             <div className="no-scale">
-              <span className="ticket-text">Free<br/>Mancing Date🎣</span>
+              <span className="ticket-text">
+                Free<br/>
+                Mancing
+                Date🎣<br/>
+              </span>
             </div>
           </div>
           <div id="raffle-red" className="entry raffle raffle-3">
             <div className="no-scale">
-              <span className="ticket-text">Free<br/>Keripik Lumba-Lumba🐬</span>
+              <span className="ticket-text">
+                Free<br/>
+                Explore 
+                Starlight🌌<br/>
+              </span>
             </div>
           </div>
         </label>

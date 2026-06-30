@@ -91,7 +91,12 @@ function Cake() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, ease: "easeOut" }}
           >
-            <svg width="800" height="200" viewBox="0 0 400 200">
+            <svg
+              width="100%"
+              height="150"
+              viewBox="0 0 400 200"
+              className="max-w-[340px] sm:max-w-[500px]"
+          >
               <defs>
                 <path
                   id="curve"
@@ -100,7 +105,7 @@ function Cake() {
                   stroke="white"
                 />
               </defs>
-              <text fontSize="40" fill="white" textAnchor="middle">
+              <text fontSize="22" fill="white" textAnchor="middle">
                 <textPath href="#curve" startOffset="50%">
                   Happy 22nd Birthday Sayang💖!
                 </textPath>
